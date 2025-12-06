@@ -1,0 +1,17 @@
+C:\Users\sofia\OneDrive\Рабочий стол\ych\прога\ShopManagementSystem\ShopManagementSystem\obj\Debug\net8.0-windows\ShopManagementSystem.Form1.resources
+C:\Users\sofia\OneDrive\Рабочий стол\ych\прога\ShopManagementSystem\ShopManagementSystem\obj\Debug\net8.0-windows\ShopManagementSystem.csproj.GenerateResource.cache
+C:\Users\sofia\OneDrive\Рабочий стол\ych\прога\ShopManagementSystem\ShopManagementSystem\obj\Debug\net8.0-windows\ShopManagementSystem.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\sofia\OneDrive\Рабочий стол\ych\прога\ShopManagementSystem\ShopManagementSystem\obj\Debug\net8.0-windows\ShopManagementSystem.AssemblyInfoInputs.cache
+C:\Users\sofia\OneDrive\Рабочий стол\ych\прога\ShopManagementSystem\ShopManagementSystem\obj\Debug\net8.0-windows\ShopManagementSystem.AssemblyInfo.cs
+C:\Users\sofia\OneDrive\Рабочий стол\ych\прога\ShopManagementSystem\ShopManagementSystem\obj\Debug\net8.0-windows\ShopManagementSystem.csproj.CoreCompileInputs.cache
+C:\Users\sofia\OneDrive\Рабочий стол\ych\прога\ShopManagementSystem\ShopManagementSystem\obj\Debug\net8.0-windows\ShopManagementSystem.ProductForm.resources
+C:\Users\sofia\OneDrive\Рабочий стол\ych\прога\ShopManagementSystem\ShopManagementSystem\bin\Debug\net8.0-windows\ShopManagementSystem.exe
+C:\Users\sofia\OneDrive\Рабочий стол\ych\прога\ShopManagementSystem\ShopManagementSystem\bin\Debug\net8.0-windows\ShopManagementSystem.deps.json
+C:\Users\sofia\OneDrive\Рабочий стол\ych\прога\ShopManagementSystem\ShopManagementSystem\bin\Debug\net8.0-windows\ShopManagementSystem.runtimeconfig.json
+C:\Users\sofia\OneDrive\Рабочий стол\ych\прога\ShopManagementSystem\ShopManagementSystem\bin\Debug\net8.0-windows\ShopManagementSystem.dll
+C:\Users\sofia\OneDrive\Рабочий стол\ych\прога\ShopManagementSystem\ShopManagementSystem\bin\Debug\net8.0-windows\ShopManagementSystem.pdb
+C:\Users\sofia\OneDrive\Рабочий стол\ych\прога\ShopManagementSystem\ShopManagementSystem\obj\Debug\net8.0-windows\ShopManagementSystem.dll
+C:\Users\sofia\OneDrive\Рабочий стол\ych\прога\ShopManagementSystem\ShopManagementSystem\obj\Debug\net8.0-windows\refint\ShopManagementSystem.dll
+C:\Users\sofia\OneDrive\Рабочий стол\ych\прога\ShopManagementSystem\ShopManagementSystem\obj\Debug\net8.0-windows\ShopManagementSystem.pdb
+C:\Users\sofia\OneDrive\Рабочий стол\ych\прога\ShopManagementSystem\ShopManagementSystem\obj\Debug\net8.0-windows\ShopManagementSystem.genruntimeconfig.cache
+C:\Users\sofia\OneDrive\Рабочий стол\ych\прога\ShopManagementSystem\ShopManagementSystem\obj\Debug\net8.0-windows\ref\ShopManagementSystem.dll
